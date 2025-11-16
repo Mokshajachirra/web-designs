@@ -1,0 +1,53 @@
+<!-- about.html - place in simple-website/about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About - My Static Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header container">
+    <nav class="navbar">
+      <a class="logo" href="index.html">
+        <span class="mark">MW</span>
+        <span><strong>MyWebsite</strong></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card article">
+      <h1>About Me</h1>
+      <p>Hello — I'm building this small static website as Task 1. This page explains the project and shows how pages share a single stylesheet for consistent styling.</p>
+
+      <h2>Details</h2>
+      <p>I used plain HTML for the pages and an external CSS file. The navigation appears on every page and the design adapts to small screens using media queries.</p>
+
+      <h2>Skills & Tools</h2>
+      <ul>
+        <li>HTML5 semantic tags (header, main, footer)</li>
+        <li>CSS layout & responsive design</li>
+        <li>Simple accessible markup</li>
+      </ul>
+
+      <div style="margin-top:10px">
+        <a class="btn" href="index.html">Back to Home</a>
+        <a class="btn" href="contact.html" style="background:#0b7280;margin-left:8px">Contact me</a>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div>© <strong>MyWebsite</strong> 2025</div>
+      <div style="color:var(--muted)">Task 1 completed</div>
+    </footer>
+  </main>
+</body>
+</html>

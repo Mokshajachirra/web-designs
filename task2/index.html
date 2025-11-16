@@ -1,0 +1,107 @@
+<!-- portfolio/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <a href="#" class="logo">Mokshaja Portfolio</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero fade-in" id="home">
+    <h1>Hi, I'm <span style="color:#0ea5a4">Chirra Mokshaja</span></h1>
+    <p>Front-End Developer & Designer passionate about crafting clean, responsive websites.</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>I enjoy turning complex ideas into simple, beautiful interfaces. I focus on responsive design, accessibility, and performance. I’ve worked with HTML, CSS, JavaScript, and React JS to bring concepts to life.</p>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://via.placeholder.com/600x350.png?text=Project+1" alt="Project 1">
+        <div class="project-content">
+          <h3>Static Website</h3>
+          <p>A multi-page HTML + CSS website built as Task 1 with a responsive layout.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="https://via.placeholder.com/600x350.png?text=Project+2" alt="Project 2">
+        <div class="project-content">
+          <h3>Portfolio Page</h3>
+          <p>This page itself—built to showcase skills and projects with simple animations.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="https://via.placeholder.com/600x350.png?text=Project+3" alt="Project 3">
+        <div class="project-content">
+          <h3>Upcoming JS Project</h3>
+          <p>Interactive page using JavaScript for Task 3—coming soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="fade-in contact">
+    <h2>Contact</h2>
+    <form onsubmit="return handleSubmit(event)" novalidate>
+      <input id="name" type="text" placeholder="Your Name" required>
+      <input id="email" type="email" placeholder="Your Email" required>
+      <textarea id="msg" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="status" style="text-align:center;margin-top:10px;color:#6b7280"></p>
+  </section>
+
+  <footer>
+    © 2025 Kalyani Portfolio – Built with HTML & CSS
+  </footer>
+
+  <script>
+    // fade-in animation trigger
+    const fades=document.querySelectorAll('.fade-in');
+    const opts={threshold:0.2};
+    const obs=new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');}})
+    },opts);
+    fades.forEach(f=>obs.observe(f));
+
+    // contact form validation
+    function handleSubmit(e){
+      e.preventDefault();
+      const n=document.getElementById('name').value.trim();
+      const em=document.getElementById('email').value.trim();
+      const m=document.getElementById('msg').value.trim();
+      const s=document.getElementById('status');
+      if(!n||!em||!m){s.textContent="Please fill all fields.";s.style.color="#b91c1c";return false;}
+      const re=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+      if(!re.test(em)){s.textContent="Enter a valid email.";s.style.color="#b91c1c";return false;}
+      s.textContent="Thanks "+n+"! Your message is ready to be sent (demo only).";
+      s.style.color="#0ea5a4";
+      e.target.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>

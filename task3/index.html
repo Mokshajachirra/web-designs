@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 3 - JavaScript Interactivity</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Interactive Page</h1>
+  </header>
+
+  <main>
+    <!-- Dropdown Menu -->
+    <section>
+      <h2>Dropdown Example</h2>
+      <button id="dropdownBtn">Show Options ▼</button>
+      <ul id="dropdownMenu" class="hidden">
+        <li>Option 1</li>
+        <li>Option 2</li>
+        <li>Option 3</li>
+      </ul>
+    </section>
+
+    <!-- Modal Section -->
+    <section>
+      <h2>Modal Popup Example</h2>
+      <button id="openModal">Open Modal</button>
+
+      <div id="myModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <h3>Hello 👋</h3>
+          <p>This is a modal popup using JavaScript.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Validation Section -->
+    <section>
+      <h2>Contact Form Validation</h2>
+      <form id="contactForm">
+        <label>Name:</label>
+        <input type="text" id="name" required />
+
+        <label>Email:</label>
+        <input type="email" id="email" required />
+
+        <label>Message:</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Interactive Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
